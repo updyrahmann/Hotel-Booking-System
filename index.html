@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EasyStay Hotel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 scroll-smooth">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full bg-blue-600 text-white shadow z-50">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">EasyStay Hotel</h1>
+    <ul class="flex gap-6">
+      <li><a href="#home" class="hover:underline">Home</a></li>
+      <li><a href="#booking" class="hover:underline">Booking</a></li>
+      <li><a href="#about" class="hover:underline">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================= HOME / HERO ================= -->
+<section id="home" class="relative h-screen bg-cover bg-center"
+style="background-image:url('https://images.unsplash.com/photo-1505691938895-1758d7feb511');">
+
+  <div class="absolute inset-0 bg-black/60"></div>
+
+  <div class="relative z-10 flex flex-col items-center justify-center h-full text-center text-white px-4 pt-20">
+    <h2 class="text-5xl font-bold mb-4">DESIGN YOUR HOUSE</h2>
+
+    <p class="max-w-xl mb-8 text-gray-200">
+      Book luxury VIP rooms and affordable normal rooms with EasyStay Hotel Booking System.
+    </p>
+
+    <div class="flex gap-4">
+      <a href="#booking"
+        class="border-2 border-yellow-400 px-8 py-3 rounded-full hover:bg-yellow-400 hover:text-black transition">
+        BOOK NOW
+      </a>
+
+      <a href="#about"
+        class="border-2 border-white px-8 py-3 rounded-full hover:bg-white hover:text-black transition">
+        WATCH MORE
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= BOOKING ================= -->
+<section id="booking"
+class="relative min-h-screen bg-cover bg-center flex items-center justify-center pt-28"
+style="background-image:url('https://images.unsplash.com/photo-1566073771259-6a8506099945');">
+
+  <div class="absolute inset-0 bg-black/70"></div>
+
+  <div class="relative z-10 bg-white text-black p-8 rounded-2xl shadow-2xl w-full max-w-md">
+    <h2 class="text-3xl font-bold text-center mb-6">Book Your Room</h2>
+
+    <form class="space-y-4">
+      <input type="text" placeholder="Your Name"
+      class="w-full p-2 border rounded-lg focus:ring-2 focus:ring-yellow-400">
+
+      <input type="text" placeholder="61xxxxxxx / 62xxxxxxx / 68xxxxxxx"
+      class="w-full p-2 border rounded-lg focus:ring-2 focus:ring-yellow-400">
+
+      <select class="w-full p-2 border rounded-lg focus:ring-2 focus:ring-yellow-400">
+        <option>Choose Room</option>
+        <option>VIP Room</option>
+        <option>Normal Room</option>
+      </select>
+
+      <input type="number" min="1" max="30" placeholder="Duration (1–30 days)"
+      class="w-full p-2 border rounded-lg focus:ring-2 focus:ring-yellow-400">
+
+      <button
+      class="bg-yellow-400 text-black w-full py-2 rounded-full font-bold hover:bg-yellow-500 transition">
+        Confirm Booking
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="pt-28 pb-16 bg-gray-100">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <h2 class="text-4xl font-bold text-center mb-4">About Our Hotel</h2>
+
+    <p class="text-center max-w-3xl mx-auto mb-10 text-gray-600">
+      EasyStay Hotel offers luxury VIP rooms and affordable normal rooms with the best services for our guests.
+    </p>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <!-- VIP -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 hover:scale-105 transition text-center">
+        <h3 class="text-2xl font-bold mb-3 text-yellow-500">VIP Room</h3>
+        <p class="mb-4 text-gray-600">
+          King-size bed, AC, Smart TV, free WiFi and luxury comfort.
+        </p>
+        <p class="font-bold text-lg">$250 per night</p>
+      </div>
+
+      <!-- NORMAL -->
+      <div class="bg-white rounded-2xl shadow-lg p-8 hover:scale-105 transition text-center">
+        <h3 class="text-2xl font-bold mb-3 text-blue-600">Normal Room</h3>
+        <p class="mb-4 text-gray-600">
+          Clean and affordable rooms with fan and free WiFi.
+        </p>
+        <p class="font-bold text-lg">$50 per night</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-black text-gray-300 text-center py-4">
+  © 2026 EasyStay Hotel. All rights reserved.
+</footer>
+
+</body>
+</html>
